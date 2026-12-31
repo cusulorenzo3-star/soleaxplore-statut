@@ -5,16 +5,16 @@
     "icon": "https://icons.duckduckgo.com/ip3/soleaxplore.be.ico",
     "slug": "sante-du-site-base-et-accueil",
     "status": "up",
-    "uptime": "99.69%",
+    "uptime": "99.70%",
     "uptimeDay": "100.00%",
     "uptimeWeek": "100.00%",
     "uptimeMonth": "99.58%",
-    "uptimeYear": "99.69%",
-    "time": 1621,
-    "timeDay": 1436,
-    "timeWeek": 1575,
-    "timeMonth": 1664,
-    "timeYear": 1621,
+    "uptimeYear": "99.70%",
+    "time": 1619,
+    "timeDay": 1513,
+    "timeWeek": 1574,
+    "timeMonth": 1660,
+    "timeYear": 1619,
     "dailyMinutesDown": {
       "2026-12-20": 185
     }

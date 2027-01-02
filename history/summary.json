@@ -4,20 +4,20 @@
     "url": "https://soleaxplore.be/.netlify/functions/sante",
     "icon": "https://icons.duckduckgo.com/ip3/soleaxplore.be.ico",
     "slug": "sante-du-site-base-et-accueil",
-    "status": "down",
-    "uptime": "99.69%",
-    "uptimeDay": "98.94%",
-    "uptimeWeek": "99.85%",
-    "uptimeMonth": "99.54%",
-    "uptimeYear": "99.69%",
-    "time": 2421,
-    "timeDay": 8825,
-    "timeWeek": 5205,
-    "timeMonth": 2776,
-    "timeYear": 2421,
+    "status": "up",
+    "uptime": "99.68%",
+    "uptimeDay": "98.41%",
+    "uptimeWeek": "99.77%",
+    "uptimeMonth": "99.52%",
+    "uptimeYear": "99.68%",
+    "time": 2403,
+    "timeDay": 7771,
+    "timeWeek": 4916,
+    "timeMonth": 2742,
+    "timeYear": 2403,
     "dailyMinutesDown": {
       "2026-12-20": 185,
-      "2027-01-02": 15
+      "2027-01-02": 23
     }
   }
 ]

@@ -1,7 +1,7 @@
 url: https://soleaxplore.be/.netlify/functions/sante
-status: up
-code: 200
-responseTime: 3615
-lastUpdated: 2027-01-02T14:44:19.978Z
+status: down
+code: 503
+responseTime: 20250
+lastUpdated: 2027-01-02T15:30:50.495Z
 startTime: 2026-11-18T08:33:46.112Z
 generator: Upptime <https://github.com/upptime/upptime>
